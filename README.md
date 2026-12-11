@@ -31,7 +31,7 @@ I enjoy designing backend systems, building scalable distributed applications, i
 **DevOps & Cloud**
 
 <p align="left">
-  <img src="https://skillicons.dev/icons?i=docker,kubernetes,jenkins,aws,azure,linux,bash,git,github" />
+  <img src="https://skillicons.dev/icons?i=docker,kubernetes,jenkins,githubactions,aws,azure,linux,bash,git,github" />
 </p>
 
 `Maven` · `Gradle` · `CI/CD`
@@ -42,13 +42,19 @@ I enjoy designing backend systems, building scalable distributed applications, i
   <img src="https://skillicons.dev/icons?i=javascript,typescript,react,html,css,tailwind" />
 </p>
 
-**AI & Machine Learning**
+**AI, Machine Learning & Data Science**
 
 <p align="left">
   <img src="https://skillicons.dev/icons?i=python" />
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/numpy/numpy-original.svg" width="48" height="48" alt="NumPy" />
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/pandas/pandas-original.svg" width="48" height="48" alt="Pandas" />
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/jupyter/jupyter-original.svg" width="48" height="48" alt="Jupyter" />
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/pytorch/pytorch-original.svg" width="48" height="48" alt="PyTorch" />
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/scikitlearn/scikitlearn-original.svg" width="48" height="48" alt="Scikit-learn" />
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/matplotlib/matplotlib-original.svg" width="48" height="48" alt="Matplotlib" />
 </p>
 
-`Machine Learning` · `Deep Learning`
+`Machine Learning` · `Deep Learning` · `Data Analysis` · `Neural Networks`
 
 **Software Engineering & Fundamentals**
 
