@@ -1,46 +1,94 @@
-## Hi there, I’m Łukasz (Senegalion)
+# Hi, I'm Łukasz Pelikan
 
-### Software Engineer | Cloud, DevOps & Backend | Java, Spring, Kafka, Azure, CI/CD | AI & ML | Computer Science Engineer | Karateka 🥋
+### Java Backend Developer | DevOps Engineer | Cloud & AI/ML
 
----
+Java Backend Developer / DevOps Engineer with commercial experience in banking and fintech environments.
 
-### About me
-I am a Java Developer/DevOps and a Computer Science graduate from Lodz University of Technology.
-Erasmus+ alum (Metropolia UAS, Helsinki).  
+Currently working at **ING Bank Śląski**, combining software development and DevOps practices. Previously involved in backend development, test automation, and fullstack projects.
 
-- 💻 Experienced with Java 17+, Kotlin, Spring Boot, Spring Cloud, REST APIs, PostgreSQL, MongoDB, Hibernate, JUnit, Docker.  
-- 🌐 Frontend skills: React, TypeScript, Tailwind CSS.  
-- 🚀 CI/CD integration and microservices architecture enthusiast.  
-- 🎓 Completed Harvard’s CS50x and 10+ advanced courses (Java Concurrency, Microservices, Docker, Kubernetes).  
-- 🏆 HackerRank certified in Software Engineering and Problem Solving.  
-- 🥋 Practicing karate for 15 years, 1st DAN black belt and sensei for 1 year.  
+I enjoy designing backend systems, building scalable distributed applications, improving development workflows, and exploring the intersection of Software Engineering and Machine Learning.
+
+[LinkedIn](https://www.linkedin.com/in/%C5%82ukasz-pelikan/) | [Portfolio](https://www.lukasz-pelikan.com/)
 
 ---
 
-### My main projects
+### Technologies & Tools
 
-- **Karate Training Management System** (Microservices)  
-  A scalable system managing karate training schedules, participants, and events using microservices architecture.
+**Programming Languages & Backend**
 
-- **City Failure Predictor** (Microservices)  
-  A microservices-based platform for reporting, monitoring, and analyzing urban incidents such as power outages, water leaks, road damage, fires, and traffic accidents.  
+<p align="left">
+  <img src="https://skillicons.dev/icons?i=java,spring,kotlin,python,c,cpp" />
+</p>
 
-- **Job Offers Aggregator** (Modular Monolith Web App)  
-  Web app aggregating job offers with modular design, implemented with Java and Spring Boot.
+**Databases & Messaging**
+
+<p align="left">
+  <img src="https://skillicons.dev/icons?i=postgres,mongodb,redis,mysql" />
+</p>
+
+`Oracle Database` · `Apache Kafka` · `REST API` · `Hibernate`
+
+**DevOps & Cloud**
+
+<p align="left">
+  <img src="https://skillicons.dev/icons?i=docker,kubernetes,jenkins,aws,azure,linux,bash,git,github" />
+</p>
+
+`Maven` · `Gradle` · `CI/CD`
+
+**Frontend Development**
+
+<p align="left">
+  <img src="https://skillicons.dev/icons?i=javascript,typescript,react,html,css,tailwind" />
+</p>
+
+**AI & Machine Learning**
+
+<p align="left">
+  <img src="https://skillicons.dev/icons?i=python" />
+</p>
+
+`Machine Learning` · `Deep Learning`
+
+**Software Engineering & Fundamentals**
+
+`Microservices Architecture` · `Object-Oriented Programming` · `SOLID Principles` · `Algorithms` · `Data Structures` · `Computer Networks` · `Scrum`
 
 ---
 
-### Get in touch
+### Education
 
-- 🔗 GitHub: [github.com/Senegalion](https://github.com/Senegalion)  
-- 🌐 Portfolio: [dev-portfolio-blog.vercel.app](https://dev-portfolio-blog-git-master-lukasz-pelikans-projects-16683e6c.vercel.app/)  
-- 📧 Email: lupelikan@gmail.com
-
----
-
-### Fun fact
-I apply principles from *Clean Code* by Robert C. Martin in my development work, aiming for maintainable, efficient software.
+- **M.Sc. Applied Computer Science** – Software Engineering & Machine Learning, Lodz University of Technology (ongoing).
+- **Master of Business Studies** – Lodz University of Technology (ongoing).
+- **B.Eng. Computer Science** – Lodz University of Technology.
+- **Erasmus+ Exchange** – Metropolia University of Applied Sciences, Helsinki.
 
 ---
 
-Thanks for stopping by! 😊
+### Selected Projects
+
+**[Karate Training Management System](https://github.com/Senegalion/KarateManagementSystem)**
+
+A web application for managing karate clubs, trainees, payments, and automated email reminders. Built with Java, Spring Boot, PostgreSQL, and PayPal API, following a modular architecture.
+
+**[City Failure Predictor](https://github.com/Yehor-Kovalenko/CityFailurePredictor)**
+
+A microservices-based platform for reporting, monitoring, and analyzing urban infrastructure incidents, including power outages, water leaks, road damage, fires, and traffic accidents.
+
+**[KSM Connect](https://github.com/Senegalion/ksm-connect)**
+
+A secure event management platform for KSM communities, featuring participant registration, Secret Santa drawings, and personalized gift wishlists.
+
+---
+
+### Beyond Technology
+
+Outside software engineering, I've been practicing karate for 15 years. I'm a 1st DAN black belt and karate instructor.
+
+---
+
+### Contact
+
+- GitHub: [Senegalion](https://github.com/Senegalion)
+- Portfolio: [lukasz-pelikan.com](https://www.lukasz-pelikan.com/)
+- Email: [lupelikan@gmail.com](mailto:lupelikan@gmail.com)
