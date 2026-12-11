@@ -1,8 +1,8 @@
 # Hi, I'm Łukasz Pelikan
 
-### Java Backend Developer | DevOps Engineer | Cloud & AI/ML
+### Java Developer | DevOps Engineer | Cloud & AI/ML
 
-Java Backend Developer / DevOps Engineer with commercial experience in banking and fintech environments.
+Java Developer / DevOps Engineer with commercial experience in banking and fintech environments.
 
 Currently working at **ING Bank Śląski**, combining software development and DevOps practices. Previously involved in backend development, test automation, and fullstack projects.
 
@@ -18,23 +18,30 @@ I enjoy designing backend systems, building scalable distributed applications, i
 
 <p align="left">
   <img src="https://skillicons.dev/icons?i=java,spring,kotlin,python,c,cpp" />
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/hibernate/hibernate-original.svg" width="48" height="48" alt="Hibernate" />
 </p>
 
 **Databases & Messaging**
 
 <p align="left">
   <img src="https://skillicons.dev/icons?i=postgres,mongodb,redis,mysql" />
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/oracle/oracle-original.svg" width="48" height="48" alt="Oracle" />
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/apachekafka/apachekafka-original.svg" width="48" height="48" alt="Apache Kafka" />
 </p>
 
-`Oracle Database` · `Apache Kafka` · `REST API` · `Hibernate`
+**Build Tools & API**
+
+<p align="left">
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/maven/maven-original.svg" width="48" height="48" alt="Maven" />
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/gradle/gradle-original.svg" width="48" height="48" alt="Gradle" />
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/openapi/openapi-original.svg" width="48" height="48" alt="OpenAPI" />
+</p>
 
 **DevOps & Cloud**
 
 <p align="left">
   <img src="https://skillicons.dev/icons?i=docker,kubernetes,jenkins,githubactions,aws,azure,linux,bash,git,github" />
 </p>
-
-`Maven` · `Gradle` · `CI/CD`
 
 **Frontend Development**
 
@@ -46,12 +53,12 @@ I enjoy designing backend systems, building scalable distributed applications, i
 
 <p align="left">
   <img src="https://skillicons.dev/icons?i=python" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/numpy/numpy-original.svg" width="48" height="48" alt="NumPy" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/pandas/pandas-original.svg" width="48" height="48" alt="Pandas" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/jupyter/jupyter-original.svg" width="48" height="48" alt="Jupyter" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/pytorch/pytorch-original.svg" width="48" height="48" alt="PyTorch" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/scikitlearn/scikitlearn-original.svg" width="48" height="48" alt="Scikit-learn" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/matplotlib/matplotlib-original.svg" width="48" height="48" alt="Matplotlib" />
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/numpy/numpy-original.svg" width="48" height="48" alt="NumPy" />
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/pandas/pandas-original.svg" width="48" height="48" alt="Pandas" />
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/jupyter/jupyter-original.svg" width="48" height="48" alt="Jupyter" />
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/pytorch/pytorch-original.svg" width="48" height="48" alt="PyTorch" />
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/scikitlearn/scikitlearn-original.svg" width="48" height="48" alt="Scikit-learn" />
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/matplotlib/matplotlib-original.svg" width="48" height="48" alt="Matplotlib" />
 </p>
 
 `Machine Learning` · `Deep Learning` · `Data Analysis` · `Neural Networks`
